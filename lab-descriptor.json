@@ -15,7 +15,7 @@
             "name": "Test file ",
             "short-name": "test-file",
             "repo": "https://github.com/virtual-labs/exp-test-iiith",
-            "tag": "v1.0.1",
+            "tag": "v1.0.2",
             "deploy": true
         }
     ],
